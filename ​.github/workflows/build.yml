@@ -1,0 +1,13 @@
+.github/workflows/build.yml
+settings.gradle
+build.gradle
+app/build.gradle
+app/src/main/AndroidManifest.xml
+app/src/main/res/xml/method.xml
+app/src/main/res/values/colors.xml
+app/src/main/res/drawable/bg_key.xml
+app/src/main/res/drawable/bg_space.xml
+app/src/main/res/layout/keyboard_view.xml
+app/src/main/java/com/ali/dxnkeyboard/StarfieldDxnView.kt
+app/src/main/java/com/ali/dxnkeyboard/AliDxnKeyboardService.kt
+
